@@ -1,0 +1,30 @@
+/* Footer tag ko transparent rakhen taake screen white dikhe */
+footer {
+    background-color: transparent;
+}
+
+/* Background sirf is box ke andar rahega */
+.footer-box {
+    background-color: #091638; /* Dark Navy Blue sirf center mein */
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Dots ko box ke andar rakhne ke liye settings */
+.footer-box::before, .footer-box::after {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border: 3px solid #f94d1c;
+    border-radius: 50%;
+}
+.footer-box::before { top: 15%; left: 45%; }
+.footer-box::after { top: 10%; right: 5%; }
+
+/* Baqi CSS wahi rahegi */
+.footer-logo { font-size: 30px; font-weight: 800; }
+.footer-nav .nav-link { color: white !important; text-decoration: none; }
+.social-icons a { color: #4b5a84; font-size: 22px; text-decoration: none; }
+.copyright-text { color: #4b5a84; font-size: 14px; }

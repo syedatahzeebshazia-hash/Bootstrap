@@ -1,0 +1,25 @@
+.navbar-brand p {
+   color: rgb(192, 122, 43);
+}
+span {
+    color: rgb(45, 45, 73);
+}
+h1{
+    color: rgb(43, 43, 90);
+}
+#navbar{
+    justify-content: flex-end;
+}
+#navbar .navbar-nav .nav-link
+{
+    color: rgb(24, 24, 24);
+}
+.content {
+    margin-top: 40%;
+}
+.bg-pic {
+   background-image: url('../../images/intro-section/intro.png');
+   background-size: cover;
+   background-position: center;
+   
+}

@@ -1,0 +1,35 @@
+/* Background Grey karne ke liye */
+.accordion-item {
+    background-color: #f8f9fa !important; /* Light Grey */
+    border: 1px solid #dee2e6 !important;
+    margin-bottom: 15px;
+}
+
+.accordion-button {
+    background-color: #f8f9fa !important; /* Button background also grey */
+    color: #333 !important;
+}
+
+/* Default Arrow hatakar + lagane ke liye */
+.accordion-button::after {
+    content: '+';
+    background-image: none !important;
+    font-size: 20px;
+    font-weight: bold;
+    color: #666;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Open hone par - dikhane ke liye */
+.accordion-button:not(.collapsed)::after {
+    content: '−'; /* Minus sign */
+    transform: none !important;
+}
+
+/* Click karne par blue focus hatane ke liye */
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(0,0,0,.125);
+}
